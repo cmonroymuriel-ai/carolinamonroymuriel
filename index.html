@@ -261,6 +261,27 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </header>
 
 <main>
+<section class="block" id="conoceme" style="background:var(--paper);padding-block:72px">
+  <div class="in conoceme-grid">
+    <div class="intro">
+      <p class="eyebrow"><span lang="es">Conóceme en 1 minuto</span><span lang="en">Meet me in 1 minute</span></p>
+      <h2><span lang="es">Casa · Protección · Tranquilidad, todo con una sola persona</span><span lang="en">Home · Protection · Peace of mind, all with one trusted person</span></h2>
+      <p lang="es">Bienes raíces, préstamos para inversionistas, seguros de vida, Medicare explicado de la A a la Z, notaría y bodas. Una sola persona de confianza para tus momentos más importantes.</p>
+      <p lang="en">Real estate, investor loans, life insurance, Medicare explained from A to Z, notary and weddings. One trusted person for your most important moments.</p>
+      <div class="actions"><a class="btn green" href="tel:+14044833168"><span lang="es">Llámame</span><span lang="en">Call me</span> (404) 483-3168</a></div>
+    </div>
+    <div class="conoceme-video">
+      <video src="conoceme-carolina.mp4" poster="conoceme-portada.jpg" controls playsinline preload="metadata"></video>
+    </div>
+  </div>
+  <style>
+    #conoceme .conoceme-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    #conoceme .conoceme-video{max-width:360px;width:100%;justify-self:center}
+    #conoceme video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;border:1px solid rgba(198,169,79,.8);padding:8px;background:var(--gold-wash);box-shadow:var(--shadow)}
+    @media (max-width:880px){#conoceme .conoceme-grid{grid-template-columns:1fr;gap:28px}}
+  </style>
+</section>
+
 <section class="index in" aria-labelledby="svc-h">
   <div class="head">
     <div>
